@@ -320,7 +320,7 @@
     var tot = tokens.reduce(function (a, t) { return a + BREDD[t.t]; }, 0);
     var x = (L.vb[0] - tot) / 2, y = L.eqY;
     var ut = [];
-    ut.push('<rect x="' + (x - 26) + '" y="' + (y - 56) + '" width="' + (tot + 52) + '" height="76" rx="22" fill="#fff" stroke="var(--linje)" stroke-width="3"/>');
+    ut.push('<rect x="' + (x - 26) + '" y="' + (y - 46) + '" width="' + (tot + 52) + '" height="80" rx="22" fill="#fff" stroke="var(--linje)" stroke-width="3"/>');
     tokens.forEach(function (t) {
       var w = BREDD[t.t], cx = x + w / 2;
       if (t.t === "tal") {
